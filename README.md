@@ -1,56 +1,28 @@
-# Hi, I'm Oluwaseun
+# Hi, I'm Oluwaseun 👋
 
-Software Engineer building practical tools for small businesses 
-in underserved markets.
+Junior full-stack developer building practical tools for small businesses.
+Before tech, I spent 7 years investigating financial crime and fraud, so I
+care about careful, reliable software.
 
-7 years in financial crime & fraud investigation before pivoting 
-into tech. I bring analytical thinking and real-world problem 
-solving to every line of code I write.
+I'm finishing my BSc in Computer Science and rebuilding my projects in
+TypeScript, with tests, CI and clean commit history.
 
-Currently in my final year of Computer Science — building in 
-public one layer at a time.
+## What I'm building
+- **FluxInventory**: low-cost, mobile-friendly stock tracking with reorder
+  alerts for small businesses. `React · Node.js · PostgreSQL` (TypeScript) in progress
+- **Sentinel**: fingerprint-based attendance for offsite teams.
+  `react native` · rebuild in progress
+- **Gamified Disaster Preparedness app**: offline gamified disaster preparedness mobile application· planned
 
----
-
-## Projects
-
-### FluxInventory
-Inventory management for small businesses in developing countries.
-Low cost, mobile-friendly stock tracking with reorder alerts.
-`React · Node.js · PostgreSQL · Express`
-[Live link](https://flux-inventory.vercel.app/) 
-
-
-### Smart Queue & Appointment System (coming soon)
-Lets customers know wait times before visiting — 
-reducing wasted trips and improving business flow.
-`React · Node.js · PostgreSQL`
-
-### Fingerprint Attendance System (coming soon)
-Employee attendance tracking for offsite small business owners 
-using personal phones or low-cost scanners.
-`React · Node.js · PostgreSQL`
-
----
+## Right now
+- Finishing my final-year project
+- Rebuilding my projects in TypeScript, one feature at a time
+- Learning cloud deployment, system design and application security
+- Looking for junior full-stack or security-adjacent developer roles in the UK
 
 ## Stack
-JavaScript · Python · C++  · React · Node.js · Express · PostgreSQL 
-· MongoDB · MySQL · Tailwind CSS · Git · REST APIs
+TypeScript (learning) · JavaScript · React · React native · Node.js · Express · PostgreSQL ·
+Tailwind CSS · Git · REST APIs
+Also used: Python · C++ · MongoDB · MySQL
 
----
-
-## Currently
-- Final year CS undergraduate
-- Building three projects in public
-- Learning DevOps, cloud deployment & system design
-- Open to junior/mid software engineering roles in the UK
-
----
-
-
-📫 Let’s connect:  
-[Portfolio Website](https://DevOluwaseun.com) | [LinkedIn](https://www.linkedin.com/in/devoluwaseun) |
-
----
-
-*Let’s build something meaningful together.* 💡
+📫 [Portfolio](https://DevOluwaseun.com) · [LinkedIn](https://www.linkedin.com/in/devoluwaseun)
